@@ -1,0 +1,59 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  
+  "logo": {
+    "type": "auto",        // Logo type: auto, builtin, small, file, etc.
+    "source": "~/.config/fastfetch/scp_logo.txt",      // Built-in logo name or file path
+    "color": {             // Override logo colors
+        "1": "#ffffff"
+    },
+  },
+  
+  "display": {
+    "color": {
+      "keys": "#ffffff",
+      "title": "#ffffff",
+    },
+    
+    "percent": {
+        "type": 3,
+        "color": {
+          "green": "#9e9e9e",
+          "yellow": "#9e9e9e",
+          "red": "#9e9e9e",
+        },
+     },
+  },
+  
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}

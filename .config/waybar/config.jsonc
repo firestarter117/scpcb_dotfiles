@@ -1,0 +1,73 @@
+// -*- mode: jsonc -*-
+{
+    "position": "top",
+    "height": 44,
+    "spacing": 4,
+    "reload_style_on_change": true,
+    "modules-left": [
+        "custom/rofi",
+        "niri/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "memory",
+        "custom/gpu-usage",
+        "cpu",
+        "pulseaudio",
+        "niri/language",
+        "tray"
+    ],
+    "custom/rofi": {
+        "format": "    ",
+	"tooltip": false,
+	"on-click": "pkill rofi || rofi -show drun"
+    },
+    "custom/gpu-usage": {
+        "exec": "cat /sys/class/hwmon/hwmon2/device/gpu_busy_percent",
+        "format": "<span foreground=\"#00ff00\">GPU</span> {}% // ",
+        "return-type": "",
+        "interval": 1
+    },
+    "clock": {
+        "format": "{:%d-%m-%Y %a %H:%M}",
+        "tooltip-format": "{calendar}",
+        "calendar": {
+            "mode": "month",
+            "on-scroll": 1,
+            "format": {
+                "months": "<span color=\"#ffffff\">{}</span>",
+                "days": "<span color=\"#ffffff\">{}</span>",
+                "today": "<span color=\"#00ff00\">{}</span>"
+            }
+        },
+        "actions": {
+            "on-click": "shift_reset",
+            "on-scroll-up": "shift_up",
+            "on-scroll-down": "shift_down"
+        }
+    },
+    "pulseaudio": {
+        "format": "<span foreground=\"#00ff00\">VOL</span> {volume}% // ",
+	"on-click": "pavucontrol"
+    },
+    "niri/language": {
+        "format": "<span foreground=\"#00ff00\">LANG</span> {} // ",
+	"format-en": "US",
+	"format-ru": "RU"
+    },
+    "tray": {
+        "spacing": 10
+    },
+    "cpu": {
+        "interval": 1,
+        "format": "<span foreground=\"#00ff00\">CPU</span> {usage}% // ",
+        "tooltip": true
+    },
+    "memory": {
+        "interval": 1,
+        "format": "<span foreground=\"#00ff00\">RAM</span> {used} GB // ",
+        "tooltip": false
+    }
+}

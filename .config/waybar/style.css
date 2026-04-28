@@ -1,0 +1,103 @@
+@define-color black #000000;
+@define-color white #ffffff;
+@define-color red #ff0000;
+@define-color green #00ff00;
+@define-color blue #0000ff;
+
+* {
+    font-family: FreeMono;
+    font-size: 16px;
+}
+
+.horizontal {
+    margin: 0 2px 0 0;
+}
+
+window#waybar {
+    background-image: url("menublack.jpg");
+}
+
+#workspaces {
+    background-color: transparent;
+}
+
+#workspaces button {
+    color: @white;
+    padding: 0 13px;
+    min-width: 0px;
+    min-height: 0px;
+    border-bottom: 0px;
+}
+
+#workspaces button.active {
+    color: @white;
+    border: 2px solid @green;
+    border-radius: 0px;
+}
+
+#clock {
+    color: @white;
+    background-color: transparent;
+}
+
+#custom-rofi {
+    background-color: transparent;
+    background-image: url("scp_white.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#custom-rofi:hover {
+    background-color: @white;
+    background-image: url("scp_black.svg");
+}
+
+#custom-gpu-usage {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#pulseaudio {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#cpu {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#memory {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#backlight {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#language {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#battery {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+
+#tray {
+    color: @white;
+    background-color: transparent;
+    padding: 0px;
+}
+

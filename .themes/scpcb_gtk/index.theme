@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=scpcb_gtk
+Comment=Theme based on scp - containment breach
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+Name=scpcb_gtk
+GtkTheme=scpcb_gtk
+IconTheme=scpcb_gtk
+MetacityTheme=scpcb_gtk

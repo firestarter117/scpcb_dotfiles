@@ -1,0 +1,36 @@
+[global]
+frame_color = "#ffffff"
+separator_color= frame
+
+icon_theme = "Papirus-Dark"
+enable_recursive_icon_lookup = true
+
+min_icon_size = 132
+max_icon_size = 132
+
+width = (490, 490)
+height = (150, 150)
+
+offset = (0, 0)
+origin = bottom-right
+
+font = Freemono Normal 18
+vertical_alignment = top
+
+corner_radius = 0
+frame_width = 3
+
+[urgency_low]
+background = "#000000"
+foreground = "#000000"
+frame_color = "#ffffff"
+
+[urgency_normal]
+background = "#000000"
+foreground = "#ffffff"
+frame_color = "#ffffff"
+
+[urgency_critical]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+frame_color = "#ff0000"

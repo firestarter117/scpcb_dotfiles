@@ -1,0 +1,60 @@
+/* Configuration */
+configuration {
+    modi: "drun";
+    font: "FreeMono 16";
+    show-icons: false;
+    display-drun: "";
+}
+
+/* Color Declaration */
+* {
+    white: #ffffff;
+    black: #000000;
+    gray: #1e1e1e;
+    yellow: #ffff00;
+}
+
+/* Global */
+* {
+    foreground: @white;
+    background: @black;
+}
+
+/* Main Window */
+window {
+    location: south;
+    width: 100%;
+    border: 2px;
+    background-image: url("menublack.jpg");
+}
+
+/* Input Bar */
+
+textbox-prompt-colon {
+    str: "";
+}
+
+entry {
+    placeholder: "";
+}
+
+/* List View */
+listview {
+    background-color: transparent;
+    border: 2px 0 0 0;
+    lines: 15;
+}
+
+/* Elements */
+element normal.normal {
+    background-color: transparent;
+}
+
+element alternate.normal {
+    background-color: transparent;
+}
+
+element selected.normal {
+    background-color: @gray;
+    text-color: @yellow;
+}

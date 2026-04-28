@@ -1,0 +1,1 @@
+notify-send -i ~/.config/niri/Chaos_Insurgency_logo.png "Chaos" "next dark fountain, kris..."  && sleep 3 && notify-send -i ~/.config/niri/Chaos_Insurgency_logo.png "Chaos" "I... mean maynard... next containment breach...."
